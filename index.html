@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Student Club – Mohamed Jaafar</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top"><span class="mark">SC</span>Student Club</a>
+    <ul class="menu" id="menu">
+      <li><a class="lk" href="#about">About</a></li>
+      <li><a class="lk" href="#medicine">Medicine</a></li>
+      <li><a class="lk" href="#programming">Programming</a></li>
+      <li><a class="lk" href="#greek-history">Greek History</a></li>
+      <li><a class="lk" href="#philosophy">Philosophy</a></li>
+      <li><a class="lk" href="#contact">Contact</a></li>
+      <li class="m-cta"><a class="btn" href="tel:0110500102">Call 0110500102</a></li>
+    </ul>
+    <div class="actions">
+      <button class="ic" id="theme" type="button" aria-label="Toggle dark mode">◐</button>
+      <a class="btn" href="tel:0110500102">Call us</a>
+      <button class="ic" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span class="bars"></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ===== HERO ===== -->
+<div class="hero">
+  <div class="wrap">
+    <h1>Learn, build and grow together</h1>
+    <p>A student club for curious minds. Explore four fields: medicine, programming, ancient Greek history and philosophy.</p>
+    <a class="btn" href="#contact">Get in touch</a>
+    <div class="chips">
+      <a href="#medicine">Medicine</a><a href="#programming">Programming</a><a href="#greek-history">Greek History</a><a href="#philosophy">Philosophy</a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div>
+      <h2>About the club</h2>
+      <p>Student Club brings students together to read, discuss and learn across subjects. Each topic below has a short explanation with an illustration, so you can start with the basics and then go deeper.</p>
+      <p>The site is run by Mohamed Jaafar, a computer science student who enjoys sharing what he learns.</p>
+    </div>
+    <div class="profile">
+      <div class="avatar" aria-hidden="true">MJ</div>
+      <h3>Mohamed Jaafar</h3>
+      <dl>
+        <dt>Role</dt><dd>Computer Science student</dd>
+        <dt>Hobby</dt><dd>Gaming</dd>
+        <dt>Phone</dt><dd><a href="tel:0110500102">0110500102</a></dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MEDICINE ===== -->
+<section class="topic" id="medicine" style="--t:#0E8F7E">
+  <div class="wrap">
+    <div class="fig">
+      <svg viewBox="0 0 400 260" role="img" aria-label="Medical cross with a heartbeat line">
+        <rect width="400" height="260" rx="20" fill="var(--t)" opacity=".14"/>
+        <rect x="170" y="36" width="60" height="120" rx="10" fill="var(--t)"/>
+        <rect x="140" y="66" width="120" height="60" rx="10" fill="var(--t)"/>
+        <polyline points="20,208 120,208 150,172 180,238 215,188 240,208 380,208" fill="none" stroke="var(--t)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div>
+      <span class="label">Topic</span>
+      <h2>Medicine</h2>
+      <p>Medicine is the science and practice of preventing, diagnosing and treating illness. A doctor listens to the patient’s story, examines the body, decides on a diagnosis and plans treatment and follow-up.</p>
+      <p>Modern medicine relies on evidence: treatments are tested in controlled clinical trials before they become standard care.</p>
+      <ul class="facts">
+        <li>Hippocrates (c. 460–370 BCE) is often called the father of medicine.</li>
+        <li>Ibn Sina’s <em>Canon of Medicine</em> (c. 1025) was taught for centuries.</li>
+        <li>Hand washing, promoted by Ignaz Semmelweis in 1847, saved many lives.</li>
+      </ul>
+      <p class="note" style="margin-top:14px">General education only. It does not replace advice from a doctor.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROGRAMMING ===== -->
+<section class="topic" id="programming" style="--t:#4338CA">
+  <div class="wrap">
+    <div class="fig">
+      <svg viewBox="0 0 400 260" role="img" aria-label="Code editor window">
+        <rect width="400" height="260" rx="20" fill="var(--t)" opacity=".14"/>
+        <rect x="40" y="30" width="320" height="200" rx="14" fill="var(--bg)" stroke="var(--t)" stroke-width="4"/>
+        <circle cx="64" cy="54" r="6" fill="var(--t)"/><circle cx="84" cy="54" r="6" fill="var(--t)" opacity=".6"/><circle cx="104" cy="54" r="6" fill="var(--t)" opacity=".3"/>
+        <rect x="64" y="88" width="120" height="12" rx="6" fill="var(--t)"/>
+        <rect x="88" y="112" width="190" height="12" rx="6" fill="var(--t)" opacity=".5"/>
+        <rect x="88" y="136" width="110" height="12" rx="6" fill="var(--t)" opacity=".5"/>
+        <rect x="64" y="160" width="150" height="12" rx="6" fill="var(--t)"/>
+        <rect x="64" y="184" width="70" height="12" rx="6" fill="var(--t)" opacity=".5"/>
+        <text x="330" y="205" text-anchor="end" font-size="34" font-weight="700" fill="var(--t)" font-family="monospace">&lt;/&gt;</text>
+      </svg>
+    </div>
+    <div>
+      <span class="label">Topic</span>
+      <h2>Programming</h2>
+      <p>Programming means writing precise instructions that a computer follows to solve a problem. At its core is the algorithm: a clear series of steps that leads to a result.</p>
+      <p>Four ideas appear in almost every language: variables store data, conditions make decisions, loops repeat work and functions split big problems into small parts.</p>
+      <ul class="facts">
+        <li>The word “algorithm” comes from the name of al-Khwarizmi, a 9th-century scholar.</li>
+        <li>Ada Lovelace wrote an early algorithm for a machine in 1843.</li>
+      </ul>
+<pre>for number in range(1, 4):
+    print("Hello, club", number)</pre>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GREEK HISTORY ===== -->
+<section class="topic" id="greek-history" style="--t:#B86E00">
+  <div class="wrap">
+    <div class="fig">
+      <svg viewBox="0 0 400 260" role="img" aria-label="Greek temple with columns">
+        <rect width="400" height="260" rx="20" fill="var(--t)" opacity=".14"/>
+        <polygon points="60,100 200,38 340,100" fill="var(--t)"/>
+        <rect x="60" y="100" width="280" height="16" fill="var(--t)"/>
+        <rect x="80" y="116" width="20" height="82" fill="var(--t)" opacity=".75"/>
+        <rect x="128" y="116" width="20" height="82" fill="var(--t)" opacity=".75"/>
+        <rect x="176" y="116" width="20" height="82" fill="var(--t)" opacity=".75"/>
+        <rect x="224" y="116" width="20" height="82" fill="var(--t)" opacity=".75"/>
+        <rect x="272" y="116" width="20" height="82" fill="var(--t)" opacity=".75"/>
+        <rect x="320" y="116" width="20" height="82" fill="var(--t)" opacity=".75"/>
+        <rect x="50" y="198" width="300" height="12" fill="var(--t)"/>
+        <rect x="36" y="210" width="328" height="12" fill="var(--t)"/>
+      </svg>
+    </div>
+    <div>
+      <span class="label">Topic</span>
+      <h2>Greek History</h2>
+      <p>Ancient Greece was a world of independent city-states such as Athens and Sparta. Its ideas about politics, science, art and theatre still shape modern life.</p>
+      <p>Historians study Greece through written sources, coins, pottery and the ruins of temples and cities.</p>
+      <ul class="facts">
+        <li>c. 508 BCE: Cleisthenes’ reforms lay the foundations of Athenian democracy.</li>
+        <li>490 BCE: Athens wins the Battle of Marathon against Persia.</li>
+        <li>480 BCE: A small Greek force holds Thermopylae against the Persian army.</li>
+        <li>336–323 BCE: Alexander the Great builds a vast empire.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PHILOSOPHY ===== -->
+<section class="topic" id="philosophy" style="--t:#C2255C">
+  <div class="wrap">
+    <div class="fig">
+      <svg viewBox="0 0 400 260" role="img" aria-label="Thinking person with a question mark in a thought bubble">
+        <rect width="400" height="260" rx="20" fill="var(--t)" opacity=".14"/>
+        <path d="M80 250 Q140 170 200 250Z" fill="var(--t)"/>
+        <circle cx="140" cy="130" r="46" fill="var(--t)"/>
+        <circle cx="205" cy="104" r="6" fill="var(--t)"/>
+        <circle cx="224" cy="86" r="10" fill="var(--t)"/>
+        <ellipse cx="300" cy="82" rx="68" ry="44" fill="var(--bg)" stroke="var(--t)" stroke-width="4"/>
+        <text x="300" y="100" text-anchor="middle" font-size="54" font-weight="700" fill="var(--t)" font-family="Inter,Arial,sans-serif">?</text>
+      </svg>
+    </div>
+    <div>
+      <span class="label">Topic</span>
+      <h2>Philosophy</h2>
+      <p>Philosophy asks the biggest questions: What is true? How should we live? What can we know? Instead of giving ready answers, it trains us to reason carefully and to examine our own beliefs.</p>
+      <p>Its main branches include logic, ethics, theory of knowledge and metaphysics.</p>
+      <ul class="facts">
+        <li>Socrates (c. 470–399 BCE) taught by asking questions, a method still used today.</li>
+        <li>Plato founded the Academy in Athens around 387 BCE.</li>
+        <li>Aristotle (384–322 BCE) wrote the first systematic works on logic.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>Want to join the club or ask a question? Call Mohamed Jaafar.</p>
+    <a class="phone" href="tel:0110500102">0110500102</a><br>
+    <a class="btn" href="tel:0110500102">Call now</a>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap">© 2026 Student Club · Created by Mohamed Jaafar, Computer Science student</div></footer>
+
+<!-- ===== SCRIPT (navbar behaviour) ===== -->
+<script>
+(function(){
+  var nav=document.getElementById("nav"),menu=document.getElementById("menu"),burger=document.getElementById("burger"),root=document.documentElement;
+
+  // Shadow after scrolling
+  function onScroll(){nav.classList.toggle("scrolled",window.scrollY>8)}
+  window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+
+  // Mobile menu
+  function setMenu(open){
+    menu.classList.toggle("open",open);
+    burger.setAttribute("aria-expanded",open);
+    burger.setAttribute("aria-label",open?"Close menu":"Open menu");
+  }
+  burger.addEventListener("click",function(){setMenu(!menu.classList.contains("open"))});
+  menu.addEventListener("click",function(e){if(e.target.closest("a"))setMenu(false)});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")setMenu(false)});
+  window.addEventListener("resize",function(){if(window.innerWidth>1000)setMenu(false)});
+
+  // Highlight the link of the section in view
+  var links=[].slice.call(menu.querySelectorAll("a.lk"));
+  var targets=links.map(function(a){return document.querySelector(a.getAttribute("href"))}).filter(Boolean);
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){links.forEach(function(a){a.classList.toggle("active",a.getAttribute("href")==="#"+en.target.id)})}
+      });
+    },{rootMargin:"-40% 0px -55% 0px"});
+    targets.forEach(function(t){io.observe(t)});
+  }
+
+  // Dark / light toggle
+  document.getElementById("theme").addEventListener("click",function(){
+    var dark=root.dataset.theme?root.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;
+    root.dataset.theme=dark?"light":"dark";
+  });
+})();
+</script>
+</body>
+</html>
